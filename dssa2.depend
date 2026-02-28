@@ -1,0 +1,23 @@
+# depslib dependency file v1.0
+1765133274 source:c:\users\user\onedrive\desktop\dsa assigment\dssa2\bst1.c
+	<stdio.h>
+	"BST1.h"
+
+1765132272 c:\users\user\onedrive\desktop\dsa assigment\dssa2\bst1.h
+	<stdio.h>
+	<stdlib.h>
+
+1765170091 source:c:\users\user\onedrive\desktop\dsa assigment\dssa2\main.c
+	<stdio.h>
+	<stdlib.h>
+	"BST1.h"
+	"Circular Queue.h"
+
+1765169036 c:\users\user\onedrive\desktop\dsa assigment\dssa2\circular queue.h
+	<stdio.h>
+	<stdlib.h>
+
+1765169075 source:c:\users\user\onedrive\desktop\dsa assigment\dssa2\circular queue.c
+	<stdio.h>
+	"Circular Queue.h"
+
